@@ -34,6 +34,7 @@ console.log(typeof move);
 
 
 
+// IN Hetrogeneous enum is support both type eum // 
 
 enum Status{
      
@@ -45,3 +46,28 @@ enum Status{
 
 const st :Status=Status.inactive;
 console.log(st);
+
+
+// ---------typescript literal-------  //  
+//  typescript literal is allow to developer defined exact value of  variable for the type safety by ensuring all varialbe can hold predefind value of variable /// 
+
+
+type  api = 'hit' | "miss";
+
+let hit : api;
+  hit = 'miss'
+console.log(hit);
+
+
+// numeric literal type //  
+ 
+type rolldice = 1|2|3|4|5|6;
+
+let mo:rolldice
+mo = 5 ;  // give error because this is not assignable instead of predefined value; 
+
+mo = 4;  // its assignable because its predefiend //  
+
+function dice():rolldice{
+    return 4;
+}

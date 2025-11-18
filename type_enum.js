@@ -24,6 +24,7 @@ var move;
 const m = move.right;
 console.log(m);
 console.log(typeof move);
+// IN Hetrogeneous enum is support both type eum // 
 var Status;
 (function (Status) {
     Status[Status["active"] = 1] = "active";
@@ -33,4 +34,13 @@ var Status;
 })(Status || (Status = {}));
 const st = Status.inactive;
 console.log(st);
+let hit;
+hit = 'miss';
+console.log(hit);
+let mo;
+mo = 5; // give error because this is not assignable instead of predefined value; 
+mo = 4; // its assignable because its predefiend //  
+function dice() {
+    return 4;
+}
 //# sourceMappingURL=type_enum.js.map
